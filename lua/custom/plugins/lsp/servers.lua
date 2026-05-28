@@ -8,7 +8,7 @@ local servers = {
   stylua = {}, -- Used to format Lua code
 
   zls = {
-    cmd = { '/home/tazend/bin/zls' },
+    cmd = { vim.env.HOME .. '/bin/zls' },
     filetypes = { 'zig', 'zir' },
     root_markers = { 'zls.json', 'build.zig', '.git' },
     workspace_required = false,
